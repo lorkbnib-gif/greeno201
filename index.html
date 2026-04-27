@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الإمبراطورية الرومانية | Roman Empire</title>
+  <meta name="description" content="موقع عربي تعريفي عن الإمبراطورية الرومانية: التاريخ، الأباطرة، الإنجازات، الخط الزمني، وأسباب التراجع." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1115;
+      --bg-soft:#171a21;
+      --card:#1e2430;
+      --text:#f5f2e8;
+      --muted:#c7bda7;
+      --gold:#d4a84f;
+      --gold-2:#f1d08b;
+      --red:#8b1e1e;
+      --line:rgba(255,255,255,.08);
+      --shadow:0 20px 50px rgba(0,0,0,.35);
+      --radius:22px;
+      --container:1200px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:"Cairo", sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(212,168,79,.18), transparent 25%),
+        radial-gradient(circle at top left, rgba(139,30,30,.18), transparent 20%),
+        linear-gradient(180deg, #0b0d11 0%, #10141b 100%);
+      color:var(--text);
+      line-height:1.8;
+    }
+
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+
+    .container{
+      width:min(var(--container), calc(100% - 32px));
+      margin-inline:auto;
+    }
+
+    .nav{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      backdrop-filter: blur(14px);
+      background:rgba(10,12,16,.72);
+      border-bottom:1px solid var(--line);
+    }
+
+    .nav-wrap{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      padding:14px 0;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      font-weight:800;
+      color:var(--gold-2);
+      font-size:1.05rem;
+    }
+
+    .brand-badge{
+      width:42px;
+      height:42px;
+      display:grid;
+      place-items:center;
+      border-radius:50%;
+      background:linear-gradient(145deg, var(--gold), #8d6318);
+      color:#1b1408;
+      font-weight:800;
+      box-shadow:var(--shadow);
+    }
+
+    .nav-links{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+    }
+
+    .nav-links a{
+      padding:8px 14px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      color:var(--muted);
+      transition:.25s ease;
+      font-size:.95rem;
+    }
+
+    .nav-links a:hover{
+      color:var(--text);
+      border-color:rgba(212,168,79,.45);
+      background:rgba(212,168,79,.08);
+    }
+
+    .hero{
+      min-height:92vh;
+      display:flex;
+      align-items:center;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        linear-gradient(90deg, rgba(15,17,21,.88) 0%, rgba(15,17,21,.55) 48%, rgba(15,17,21,.72) 100%),
+        url('https://sspark.genspark.ai/cfimages?u1=I%2Bw7sH9ngDBNgu9N5p15Zc%2BktC0r4kDBRjGAomMltmedEaPZq9%2FSpVdHxoy5pRx0uRphKF3PA4MNbfm7olOOKbcABnlV2oQgEfVHYbEPHX2%2F5%2FIXAm2bcY0tzILJowpN7E5%2F1F8%2FZFVmaBs7Lk%2FwMnGUKFyjUPYEvXg0P3Mj76qJAebOY%2F9a1JhcnLwLuyR1x7vpE4%2BPAqPudIU3AG8jytrceHjGbTUARZqJwkqi&u2=O8pKtvMvpTb5j0OD&width=2560') center/cover no-repeat;
+      z-index:-2;
+    }
+
+    .hero::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(180deg, transparent 55%, rgba(10,12,16,.95) 100%);
+      z-index:-1;
+    }
+
+    .hero-content{
+      max-width:760px;
+      padding:72px 0 40px;
+    }
+
+    .eyebrow{
+      display:inline-block;
+      padding:8px 14px;
+      border:1px solid rgba(212,168,79,.3);
+      border-radius:999px;
+      color:var(--gold-2);
+      background:rgba(212,168,79,.08);
+      margin-bottom:18px;
+      font-size:.95rem;
+    }
+
+    h1{
+      margin:0 0 16px;
+      font-size:clamp(2.3rem, 5vw, 4.8rem);
+      line-height:1.15;
+      font-weight:800;
+    }
+
+    .hero p{
+      color:#ebe3d2;
+      font-size:1.08rem;
+      max-width:680px;
+      margin:0 0 24px;
+    }
+
+    .hero-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      margin-top:28px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:14px 20px;
+      border-radius:14px;
+      font-weight:700;
+      transition:.25s ease;
+      border:1px solid transparent;
+    }
+
+    .btn-primary{
+      background:linear-gradient(135deg, var(--gold), #b98521);
+      color:#1c1408;
+      box-shadow:var(--shadow);
+    }
+
+    .btn-primary:hover{transform:translateY(-2px)}
+
+    .btn-secondary{
+      border-color:rgba(255,255,255,.14);
+      color:var(--text);
+      background:rgba(255,255,255,.05);
+    }
+
+    .btn-secondary:hover{
+      border-color:rgba(212,168,79,.4);
+      background:rgba(212,168,79,.08);
+    }
+
+    .stats{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:16px;
+      margin-top:38px;
+    }
+
+    .stat{
+      background:rgba(255,255,255,.05);
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:18px;
+      backdrop-filter:blur(8px);
+    }
+
+    .stat strong{
+      display:block;
+      font-size:1.6rem;
+      color:var(--gold-2);
+      margin-bottom:6px;
+    }
+
+    section{
+      padding:86px 0;
+    }
+
+    .section-head{
+      max-width:760px;
+      margin-bottom:34px;
+    }
+
+    .section-head span{
+      color:var(--gold-2);
+      font-weight:700;
+      display:inline-block;
+      margin-bottom:8px;
+    }
+
+    .section-head h2{
+      margin:0 0 10px;
+      font-size:clamp(1.8rem, 3vw, 3rem);
+      line-height:1.2;
+    }
+
+    .section-head p{
+      margin:0;
+      color:var(--muted);
+    }
+
+    .grid-2{
+      display:grid;
+      grid-template-columns:1.05fr .95fr;
+      gap:24px;
+    }
+
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      padding:24px;
+      box-shadow:var(--shadow);
+    }
+
+    .card h3{
+      margin-top:0;
+      margin-bottom:12px;
+      color:var(--gold-2);
+    }
+
+    .card p, .card li{
+      color:#efe7d7;
+    }
+
+    .info-list{
+      display:grid;
+      gap:14px;
+      padding:0;
+      margin:0;
+      list-style:none;
+    }
+
+    .info-list li{
+      padding:14px 16px;
+      border-radius:16px;
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--line);
+    }
+
+    .timeline{
+      position:relative;
+      display:grid;
+      gap:18px;
+      margin-top:12px;
+    }
+
+    .timeline::before{
+      content:"";
+      position:absolute;
+      top:0;
+      bottom:0;
+      right:16px;
+      width:2px;
+      background:linear-gradient(var(--gold), transparent);
+      opacity:.7;
+    }
+
+    .timeline-item{
+      position:relative;
+      padding:0 52px 0 0;
+    }
+
+    .timeline-item::before{
+      content:"";
+      position:absolute;
+      right:8px;
+      top:10px;
+      width:18px;
+      height:18px;
+      border-radius:50%;
+      background:var(--gold);
+      box-shadow:0 0 0 6px rgba(212,168,79,.15);
+    }
+
+    .timeline-item .box{
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:18px;
+    }
+
+    .timeline-item h4{
+      margin:0 0 8px;
+      color:var(--gold-2);
+      font-size:1.08rem;
+    }
+
+    .emperors{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+    }
+
+    .emperor-card{
+      overflow:hidden;
+      padding:0;
+    }
+
+    .emperor-card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+      border-bottom:1px solid var(--line);
+    }
+
+    .emperor-card .content{
+      padding:18px;
+    }
+
+    .emperor-card h3{
+      margin:0 0 8px;
+      font-size:1.2rem;
+    }
+
+    .pill{
+      display:inline-block;
+      padding:6px 10px;
+      border-radius:999px;
+      background:rgba(212,168,79,.12);
+      border:1px solid rgba(212,168,79,.25);
+      color:var(--gold-2);
+      font-size:.85rem;
+      margin-bottom:12px;
+    }
+
+    .features{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+
+    .feature{
+      padding:22px;
+    }
+
+    .feature h3{
+      margin:8px 0 10px;
+      color:var(--gold-2);
+    }
+
+    .icon{
+      width:54px;
+      height:54px;
+      border-radius:16px;
+      display:grid;
+      place-items:center;
+      font-size:1.4rem;
+      background:linear-gradient(135deg, rgba(212,168,79,.22), rgba(139,30,30,.18));
+      border:1px solid rgba(212,168,79,.25);
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+
+    .gallery-item{
+      overflow:hidden;
+      padding:0;
+    }
+
+    .gallery-item img{
+      height:240px;
+      width:100%;
+      object-fit:cover;
+    }
+
+    .gallery-item .meta{
+      padding:16px;
+    }
+
+    .gallery-item small{
+      color:var(--muted);
+      display:block;
+      margin-top:6px;
+    }
+
+    .sources{
+      display:grid;
+      gap:12px;
+    }
+
+    .source-link{
+      display:block;
+      padding:14px 16px;
+      border-radius:16px;
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--line);
+      color:#efe7d7;
+      transition:.2s ease;
+    }
+
+    .source-link:hover{
+      border-color:rgba(212,168,79,.35);
+      transform:translateY(-2px);
+    }
+
+    footer{
+      padding:28px 0 50px;
+      color:var(--muted);
+      border-top:1px solid var(--line);
+    }
+
+    .footer-wrap{
+      display:flex;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+
+    @media (max-width: 1100px){
+      .emperors{grid-template-columns:repeat(2,1fr)}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .features{grid-template-columns:1fr 1fr}
+      .stats{grid-template-columns:repeat(2,1fr)}
+      .grid-2{grid-template-columns:1fr}
+    }
+
+    @media (max-width: 720px){
+      .nav-wrap{flex-direction:column; align-items:flex-start}
+      .nav-links{width:100%}
+      .hero{min-height:auto; padding:40px 0}
+      .stats,
+      .emperors,
+      .features,
+      .gallery{
+        grid-template-columns:1fr;
+      }
+      .hero-content{padding-top:36px}
+      .timeline::before{right:12px}
+      .timeline-item{padding-right:42px}
+      .timeline-item::before{right:4px}
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <div class="brand-badge">SPQR</div>
+        <span>الإمبراطورية الرومانية</span>
+      </div>
+
+      <div class="nav-links">
+        <a href="#about">نبذة</a>
+        <a href="#timeline">الخط الزمني</a>
+        <a href="#emperors">الأباطرة</a>
+        <a href="#achievements">الإنجازات</a>
+        <a href="#decline">التراجع</a>
+        <a href="#gallery">المعرض</a>
+        <a href="#sources">المصادر</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="eyebrow">تاريخ • حضارة • عسكرية • عمارة</span>
+        <h1>الإمبراطورية الرومانية<br>من صعود أغسطس إلى سقوط الغرب</h1>
+        <p>
+          كانت الإمبراطورية الرومانية واحدة من أعظم القوى السياسية والعسكرية في العالم القديم.
+          بدأت رسميًا سنة 27 ق.م مع أغسطس، ووصلت إلى أقصى اتساعها تقريبًا في عهد تراجان سنة 117 م،
+          ثم انقسمت سنة 395 م إلى قسمين شرقي وغربي، قبل أن يسقط الغرب سنة 476 م.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#timeline">استكشف الخط الزمني</a>
+          <a class="btn btn-secondary" href="#sources">عرض المصادر</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <strong>27 ق.م</strong>
+            بداية الإمبراطورية مع أغسطس
+          </div>
+          <div class="stat">
+            <strong>117 م</strong>
+            من فترات الذروة والتوسع
+          </div>
+          <div class="stat">
+            <strong>395 م</strong>
+            الانقسام إلى شرق وغرب
+          </div>
+          <div class="stat">
+            <strong>476 م</strong>
+            سقوط الإمبراطورية الغربية
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span>نبذة تاريخية</span>
+        <h2>ما هي الإمبراطورية الرومانية؟</h2>
+        <p>
+          هي الدولة التي خلفت الجمهورية الرومانية، وتمركزت حول مدينة روما، وامتدت عبر أجزاء واسعة من أوروبا
+          وشمال أفريقيا وغرب آسيا. عُرفت بقوتها العسكرية، ونظامها الإداري، وطرقها، وقوانينها، وميراثها المعماري والثقافي.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>لماذا كانت مهمة؟</h3>
+          <p>
+            في أوجها كانت الإمبراطورية الرومانية من أوسع الكيانات السياسية والاجتماعية في الحضارة الغربية.
+            كما ارتبط اسمها بفترة "السلام الروماني" التي استمرت أكثر من قرنين وشهدت استقرارًا وازدهارًا
+            نسبيًا في أجزاء واسعة من العالم المتوسطي.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>حقائق سريعة</h3>
+          <ul class="info-list">
+            <li><strong>العاصمة:</strong> روما، ثم أصبحت القسطنطينية مركزًا مهمًا في الشرق لاحقًا.</li>
+            <li><strong>اللغات:</strong> اللاتينية في الغرب، واليونانية كانت مؤثرة بقوة في الشرق.</li>
+            <li><strong>نظام الحكم:</strong> إمبراطوري مع استمرار بعض مؤسسات الجمهورية مثل مجلس الشيوخ.</li>
+            <li><strong>الإرث:</strong> القانون الروماني، الطرق، العمارة، التنظيم الإداري، واللغة اللاتينية.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <span>الخط الزمني</span>
+        <h2>أهم محطات الإمبراطورية الرومانية</h2>
+        <p>
+          هذا ملخص زمني سريع يساعد الزائر على فهم الانتقال من الجمهورية إلى الإمبراطورية، ثم الانقسام والتراجع.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="box">
+            <h4>27 ق.م — بداية الإمبراطورية</h4>
+            <p>أصبح أوكتافيان هو أغسطس، ويُعد ذلك التاريخ نقطة البداية الرسمية للإمبراطورية الرومانية.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="box">
+            <h4>27 ق.م – 14 م — عهد أغسطس</h4>
+            <p>ترسخت أسس الحكم الإمبراطوري، وبدأت مرحلة من الاستقرار السياسي والإداري عُرفت لاحقًا ببدايات السلام الروماني.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="box">
+            <h4>98 – 117 م — عهد تراجان</h4>
+            <p>بلغت الإمبراطورية أحد أكبر حدودها الجغرافية، وأصبحت قوة عظمى في العالم القديم.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="box">
+            <h4>284 م — إصلاحات ديوكلتيان</h4>
+            <p>شهدت الدولة إصلاحات واسعة لمحاولة إعادة الاستقرار بعد قرن من الأزمات والاضطرابات.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="box">
+            <h4>313 م — مرسوم ميلانو</h4>
+            <p>أقر قسطنطين مبدأ التسامح الديني، وبدأت المسيحية تنال وضعًا أكثر قبولًا داخل الدولة.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="box">
+            <h4>395 م — الانقسام النهائي</h4>
+            <p>بعد وفاة ثيودوسيوس الأول انقسمت الإمبراطورية إلى قسمين: شرقي وغربي.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="box">
+            <h4>410 م — نهب مدينة روما</h4>
+            <p>تعرضت روما للنهب على يد القوط الغربيين، وكان ذلك من العلامات الرمزية الكبيرة على ضعف الغرب.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="box">
+            <h4>476 م — سقوط الإمبراطورية الغربية</h4>
+            <p>أُطيح برومولوس أوغستولوس، آخر أباطرة الغرب، على يد أودواكر، ويُعد هذا الحدث النهاية التقليدية للغرب الروماني.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="emperors">
+    <div class="container">
+      <div class="section-head">
+        <span>أباطرة بارزون</span>
+        <h2>شخصيات صنعت تاريخ روما</h2>
+        <p>
+          يمكن إبراز هؤلاء الأباطرة في الموقع لأنهم يمثلون مراحل التأسيس، التوسع، الإصلاح، والانقسام.
+        </p>
+      </div>
+
+      <div class="emperors">
+        <article class="card emperor-card">
+          <img src="https://sspark.genspark.ai/cfimages?u1=0pYVfjYfIS8%2BOvcGcB1HOcLnEcNewY1k0ekTX9v9f9MCTfEcb%2Fh8XBJ6E0VempI9123EG1gWmMiz78trPWbeYvsVVmevsoFquDo%2BcT6xmjnh2BUg5RcURsCZLArvnq0%3D&u2=Mk9GjWmbD%2B%2BVlogE&width=2560" alt="تمثال أغسطس من بريما بورتا">
+          <div class="content">
+            <span class="pill">المؤسس</span>
+            <h3>أغسطس</h3>
+            <p>
+              أول إمبراطور روماني فعليًا، ثبّت الحكم الإمبراطوري وأطلق مرحلة طويلة من الاستقرار والإصلاح الإداري.
+            </p>
+          </div>
+        </article>
+
+        <article class="card emperor-card">
+          <img src="https://sspark.genspark.ai/cfimages?u1=c3EpinSt8K3HJNX3Rc6IlyZMyUFUmkjYSw3fULEYe92atWypGwONg3hL2P%2FziYXm5xO%2BRdIBLMxC%2FFTKh10eqh5dMp%2FCpD974dUHLW18KXlaL8XZ%2B%2FyRw%2Bjpa1267CsW9oebEvAHMycb6JrY2A%3D%3D&u2=oJCXLoC4JosNsTy3&width=2560" alt="تمثال أغسطس الروماني">
+          <div class="content">
+            <span class="pill">مرحلة التأسيس</span>
+            <h3>العهد الأوغستي</h3>
+            <p>
+              يُستعمل هذا التمثال الشهير بصريًا لتمثيل بداية عصر الإمبراطورية، وترسيخ صورة الحاكم الروماني المركزي.
+            </p>
+          </div>
+        </article>
+
+        <article class="card emperor-card">
+          <img src="https://sspark.genspark.ai/cfimages?u1=JO5C5gudyOr0dSay%2FtYXmWNRAZ547PjwutGTx%2BvO0IHcYoM7AQcn9XbntgA8MmxmmklYn1A7226PI4CalrOYdwHZ3MfhzPugFz7TGNIHCa2rsXPKm0wkdfvAO0Dp&u2=kjUbloludFomdvoZ&width=2560" alt="خريطة الإمبراطورية الرومانية">
+          <div class="content">
+            <span class="pill">الذروة</span>
+            <h3>تراجان</h3>
+            <p>
+              يُعد عهده من فترات الاتساع الكبرى، وغالبًا ما يُشار إليه عند الحديث عن أقصى حدود الإمبراطورية.
+            </p>
+          </div>
+        </article>
+
+        <article class="card emperor-card">
+          <img src="https://sspark.genspark.ai/cfimages?u1=CWIe%2Bu4sVfdf162x%2Fci40ScNlsvBu%2FLYWnn2PIk6srFuLmDfSaPEqTumqEwQfX9peHgpB5iq9ulwTUIZG1%2F4qWqLQqS6HxZZTFSSj11UzMU7kN7ev3Y1d%2FJsydbHyDK9Pyo%3D&u2=uDaW08cyIwxUTc5R&width=2560" alt="خريطة الإمبراطورية الرومانية حوالي 400م">
+          <div class="content">
+            <span class="pill">الانقسام والتراجع</span>
+            <h3>قسطنطين وثيودوسيوس الأول</h3>
+            <p>
+              ارتبط قسطنطين بنقل مركز القوة إلى القسطنطينية، بينما مثّل ثيودوسيوس الأول آخر من حكم الإمبراطورية موحدة.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <div class="container">
+      <div class="section-head">
+        <span>الإنجازات</span>
+        <h2>كيف غيّرت روما العالم القديم؟</h2>
+        <p>
+          لم تكن قوة روما قائمة على الجيش فقط، بل على الإدارة، والهندسة، والقانون، والبنية التحتية التي ساعدت على توحيد إمبراطورية واسعة.
+        </p>
+      </div>
+
+      <div class="features">
+        <div class="card feature">
+          <div class="icon">🛣️</div>
+          <h3>الطرق الرومانية</h3>
+          <p>
+            غطت شبكة الطرق العامة أكثر من 120,000 كيلومتر، وساعدت على تحريك الجيوش والسلع والأفكار بسرعة كبيرة عبر أنحاء الإمبراطورية.
+          </p>
+        </div>
+
+        <div class="card feature">
+          <div class="icon">⚖️</div>
+          <h3>القانون والإدارة</h3>
+          <p>
+            ترك الرومان إرثًا قانونيًا وإداريًا ضخمًا، وأسهموا في تطوير أنماط الحكم، وتنظيم المدن، وإدارة الأقاليم.
+          </p>
+        </div>
+
+        <div class="card feature">
+          <div class="icon">🏛️</div>
+          <h3>العمارة والهندسة</h3>
+          <p>
+            اشتهرت روما بالقنوات المائية والحمامات العامة والطرق والجسور والأقواس، إضافة إلى تحسين تقنيات البناء والخرسانة.
+          </p>
+        </div>
+      </div>
+
+      <div style="margin-top:24px" class="grid-2">
+        <div class="card">
+          <h3>السلام الروماني Pax Romana</h3>
+          <p>
+            ارتبطت الإمبراطورية بفترة استقرار وازدهار طويلة نسبيًا تُعرف باسم "السلام الروماني"، وقد وفرت بيئة مناسبة للتجارة والبناء والإدارة والتوسع الثقافي.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>اللغة والثقافة</h3>
+          <p>
+            أصبحت اللاتينية لغة مركزية في الغرب، كما حفظت الإمبراطورية كثيرًا من التراث الإغريقي وطوّرته داخل مؤسساتها وثقافتها العامة.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="decline">
+    <div class="container">
+      <div class="section-head">
+        <span>التراجع</span>
+        <h2>لماذا ضعفت الإمبراطورية الغربية؟</h2>
+        <p>
+          لا يوجد سبب واحد فقط، بل مجموعة عوامل سياسية وعسكرية واقتصادية تراكمت عبر الزمن.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>أسباب رئيسية</h3>
+          <ul class="info-list">
+            <li>عدم الاستقرار السياسي وتكرار الصراعات على السلطة.</li>
+            <li>الضغط العسكري والغزوات الخارجية على حدود الإمبراطورية.</li>
+            <li>الأزمات الاقتصادية والتضخم والضرائب القاسية واضطراب التجارة.</li>
+            <li>تحول الدولة إلى نظام أكثر عسكرية في بعض الفترات.</li>
+            <li>ضعف الغرب مقارنةً بشرقٍ كان أكثر ثراءً واستقرارًا.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>الانقسام بين الشرق والغرب</h3>
+          <p>
+            بعد وفاة ثيودوسيوس الأول سنة 395 م، أصبح الانقسام بين الشرق والغرب نهائيًا. كان القسم الشرقي
+            أكثر قدرة على الصمود بفضل موارده وموقعه، بينما ازداد ضعف القسم الغربي حتى سقط سنة 476 م.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span>معرض بصري</span>
+        <h2>صور تعطي الموقع طابعًا تاريخيًا قويًا</h2>
+        <p>
+          استخدمت هنا صورًا مناسبة للعرض المباشر. لاحقًا يمكنك تنزيلها محليًا ووضعها داخل مجلد صور خاص بمشروعك.
+        </p>
+      </div>
+
+      <div class="gallery">
+        <article class="card gallery-item">
+          <img src="https://sspark.genspark.ai/cfimages?u1=SVdtRjLyL1uUdyObUdxY%2FyyIwYSkF1hmjfwVJN7x7Z3e0V2ja8iJnBfO%2FzbOLs2lDcNSu2XpK%2Bvaer9DJjqEDGae1zibmVragkiQsKp%2FQHNDl7W5s79Ctl9Rjn0sZyH8ARXRkywQelFX41ezeX2NIz36ju7k%2FcZSNPhUpQ%3D%3D&u2=JkY4%2BvGc%2BfEIufG7&width=2560" alt="خريطة الإمبراطورية الرومانية سنة 117">
+          <div class="meta">
+            <strong>خريطة الإمبراطورية</strong>
+            <small>مناسبة لقسم الاتساع الجغرافي والخط الزمني.</small>
+          </div>
+        </article>
+
+        <article class="card gallery-item">
+          <img src="https://sspark.genspark.ai/cfimages?u1=0pYVfjYfIS8%2BOvcGcB1HOcLnEcNewY1k0ekTX9v9f9MCTfEcb%2Fh8XBJ6E0VempI9123EG1gWmMiz78trPWbeYvsVVmevsoFquDo%2BcT6xmjnh2BUg5RcURsCZLArvnq0%3D&u2=Mk9GjWmbD%2B%2BVlogE&width=2560" alt="تمثال أغسطس">
+          <div class="meta">
+            <strong>تمثال أغسطس</strong>
+            <small>مثالي لقسم المؤسس أو الأباطرة.</small>
+          </div>
+        </article>
+
+        <article class="card gallery-item">
+          <img src="https://sspark.genspark.ai/cfimages?u1=I%2Bw7sH9ngDBNgu9N5p15Zc%2BktC0r4kDBRjGAomMltmedEaPZq9%2FSpVdHxoy5pRx0uRphKF3PA4MNbfm7olOOKbcABnlV2oQgEfVHYbEPHX2%2F5%2FIXAm2bcY0tzILJowpN7E5%2F1F8%2FZFVmaBs7Lk%2FwMnGUKFyjUPYEvXg0P3Mj76qJAebOY%2F9a1JhcnLwLuyR1x7vpE4%2BPAqPudIU3AG8jytrceHjGbTUARZqJwkqi&u2=O8pKtvMvpTb5j0OD&width=2560" alt="الكولوسيوم في روما">
+          <div class="meta">
+            <strong>الكولوسيوم</strong>
+            <small>يعكس العمارة والقوة الرمزية لروما.</small>
+          </div>
+        </article>
+
+        <article class="card gallery-item">
+          <img src="https://sspark.genspark.ai/cfimages?u1=%2FhekDszNfpcRMREmxODHcYC5wPK1i6QAV25M6%2FwYiyBGV43odBKr75AW8xwPtcOiBXNOBP7EC6sWaQjJn%2BFnP9o7y6%2BSbzQ97bjjRLq6VIkc0zhDIZNNGJQw5P064njWRypvmqizDUz8%2BCVS8dWEdRZODkbVCqxK&u2=9yS3zBB9fs3ad9XE&width=2560" alt="طريق روماني أثري">
+          <div class="meta">
+            <strong>الطرق الرومانية</strong>
+            <small>مناسبة لقسم البنية التحتية والهندسة.</small>
+          </div>
+        </article>
+
+        <article class="card gallery-item">
+          <img src="https://sspark.genspark.ai/cfimages?u1=CWIe%2Bu4sVfdf162x%2Fci40ScNlsvBu%2FLYWnn2PIk6srFuLmDfSaPEqTumqEwQfX9peHgpB5iq9ulwTUIZG1%2F4qWqLQqS6HxZZTFSSj11UzMU7kN7ev3Y1d%2FJsydbHyDK9Pyo%3D&u2=uDaW08cyIwxUTc5R&width=2560" alt="خريطة روما حوالي 400 ميلادي">
+          <div class="meta">
+            <strong>روما المتأخرة</strong>
+            <small>مثالية لشرح الانقسام وأواخر الإمبراطورية.</small>
+          </div>
+        </article>
+
+        <article class="card gallery-item">
+          <img src="https://sspark.genspark.ai/cfimages?u1=4uPcTmofswMdiYgY%2FPGJR37rUzwU%2F1KXNDaB9weiwl4wbEqqSVnoWSjdNCrjZQAEWTko7CbqPkAFyZnu8KREkg2HfTyqutg3v9M6YAAC8xOq2b7AqdY%3D&u2=Oio2m27EsN1QuTP8&width=2560" alt="الكولوسيوم في روما">
+          <div class="meta">
+            <strong>أثر معماري إضافي</strong>
+            <small>صورة بديلة لإثراء التصميم البصري.</small>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="sources">
+    <div class="container">
+      <div class="section-head">
+        <span>المراجع</span>
+        <h2>مصادر المحتوى والصور</h2>
+        <p>
+          هذه الروابط مناسبة لوضعها في أسفل الموقع لإظهار التوثيق والمصداقية.
+        </p>
+      </div>
+
+      <div class="sources">
+        <a class="source-link" href="https://www.britannica.com/place/Roman-Empire" target="_blank">Britannica — Roman Empire</a>
+        <a class="source-link" href="https://www.britannica.com/place/Timeline-of-the-Roman-Empire" target="_blank">Britannica — Timeline of the Roman Empire</a>
+        <a class="source-link" href="https://www.britannica.com/place/Roman-Empire/Height-and-decline-of-imperial-Rome" target="_blank">Britannica — Height and Decline of Imperial Rome</a>
+        <a class="source-link" href="https://www.worldhistory.org/Roman_Empire/" target="_blank">World History Encyclopedia — Roman Empire</a>
+        <a class="source-link" href="https://www.worldhistory.org/article/758/roman-roads/" target="_blank">World History Encyclopedia — Roman Roads</a>
+
+        <a class="source-link" href="https://commons.wikimedia.org/wiki/File:RomanEmpire_117.svg" target="_blank">Wikimedia Commons — RomanEmpire 117.svg</a>
+        <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Roman_Empire_full_map.jpg" target="_blank">Wikimedia Commons — Roman Empire full map</a>
+        <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Augustus_of_Prima_Porta.jpg" target="_blank">Wikimedia Commons — Augustus of Prima Porta</a>
+        <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Colosseum_-_Rome_-_Italy_(16800139540).jpg" target="_blank">Wikimedia Commons — Colosseum photo</a>
+        <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Roselle_Archaeological_Park_Roman_road_with_ruts.JPG" target="_blank">Wikimedia Commons — Roman road</a>
+        <a class="source-link" href="https://commons.wikimedia.org/wiki/File:The_Roman_Empire_ca_400_AD.png" target="_blank">Wikimedia Commons — Roman Empire ca. 400 AD</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-wrap">
+      <div>© <span id="year"></span> — موقع تعريفي عن الإمبراطورية الرومانية</div>
+      <div>تصميم عربي حديث بملف HTML واحد</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const links = document.querySelectorAll('.nav-links a');
+    links.forEach(link => {
+      link.addEventListener('click', () => {
+        links.forEach(l => l.style.color = '');
+        link.style.color = '#f1d08b';
+      });
+    });
+    <p>عمل الطالب محمد ابراهيم الامين</p>
+  </script>
+</body>
+</html>
